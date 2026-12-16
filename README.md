@@ -6,7 +6,7 @@ Automated ingestion pipeline that fetches help center articles via REST API, nor
 
 1. Clone the repository and activate a Python virtual environment:
    ```bash
-   git clone [https://github.com/](https://github.com/)<ngbio>/kb-delta-sync.git
+   git clone [https://github.com/ngbio/kb-delta-sync.git](https://github.com/ngbio/kb-delta-sync.git)
    cd kb-delta-sync
    python -m venv .venv
    # Windows PowerShell:
