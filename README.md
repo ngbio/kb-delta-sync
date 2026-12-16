@@ -59,4 +59,4 @@ docker run --rm -e API_KEY=your_gemini_api_key kb-sync main.py
 ## 5. Assistant Sanity Check
 Sample query: *"How do I add a YouTube video?"*
 
-![Assistant Demo](screenshot.png)
+![Assistant Demo](<img width="969" height="522" alt="Screenshot 2026-12-16 214308" src="https://github.com/user-attachments/assets/81c1cfe2-e8cc-495f-a75b-5c73ca40f11f" />)
